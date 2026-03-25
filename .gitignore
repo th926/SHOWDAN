@@ -1,0 +1,9 @@
+/build
+/.cache
+/debug
+/release
+external/
+old/
+/.zed
+example.json
+response.text
